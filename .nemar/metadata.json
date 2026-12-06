@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Forster et al., 2025, Pre-stimulus beta power mediates explicit and implicit perceptual biases in distinct cortical areas",
-  "description": "A derivative BIDS EEG dataset of 1000 Hz BrainVision recordings from 83 healthy adults across two studies (43 in Study 1, 40 in Study 2) performing a near-threshold somatosensory detection task with confidence ratings. It supports investigation of how pre-stimulus beta power relates to explicit and implicit perceptual biases. The recordings were converted from concatenated MNE FIF files of the original Edmond deposit and are accompanied by aligned behavioral data.",
-  "methods_description": "62-channel scalp EEG (actiCAP, BrainVision) plus ECG and VEOG, and respiration in Study 2, was recorded during near-threshold electrical finger stimulation with detection and confidence ratings. Study 1 was acquired at 2500 Hz and downsampled to 1000 Hz, and Study 2 was acquired at 1000 Hz. Blocks were concatenated with MNE and converted to BrainVision BIDS.",
+  "description": "A derivative BIDS EEG dataset of 1000 Hz BrainVision recordings from 83 healthy adults across two studies (43 in Study 1, 40 in Study 2) performing a near-threshold somatosensory detection and confidence rating task. Trials used cued stimulus probability designs, either mini-block or trial-by-trial. The recordings were converted from concatenated MNE FIF files and aligned with cleaned behavioral data. They support research on how pre-stimulus beta power relates to explicit and implicit perceptual biases.",
+  "methods_description": "62-channel scalp EEG was recorded with BrainVision actiCAP, along with ECG, VEOG, and respiration (Study 2). Study 1 was acquired at 2500 Hz and downsampled to 1000 Hz, and Study 2 was acquired at 1000 Hz. The online bandpass filter was 0.015-1000 Hz, and electrode impedances were 10 kΩ or lower. Five experimental blocks were concatenated per participant. Participants detected near-threshold electrical finger stimulation and rated their confidence.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -84,5 +84,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "1f27b8bc188ac0e22cbf71016ece1a28b7ed5dde42346fd184c35d3ccc350b10"
+  "source_hash": "510a36b1eaa646e5fa627166191581b97330637edb39824e46669e87ae244c37"
 }
