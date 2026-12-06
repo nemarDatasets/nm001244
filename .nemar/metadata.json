@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Forster et al., 2025, Pre-stimulus beta power mediates explicit and implicit perceptual biases in distinct cortical areas",
-  "description": "A derivative BIDS EEG dataset of 1000 Hz BrainVision recordings from 83 healthy adults across two studies (43 in Study 1, 40 in Study 2) performing a near-threshold somatosensory detection and confidence rating task. Trials used cued stimulus probability designs, either mini-block or trial-by-trial. The recordings were converted from concatenated MNE FIF files and aligned with cleaned behavioral data. They support research on how pre-stimulus beta power relates to explicit and implicit perceptual biases.",
-  "methods_description": "62-channel scalp EEG was recorded with BrainVision actiCAP, along with ECG, VEOG, and respiration (Study 2). Study 1 was acquired at 2500 Hz and downsampled to 1000 Hz, and Study 2 was acquired at 1000 Hz. The online bandpass filter was 0.015-1000 Hz, and electrode impedances were 10 kΩ or lower. Five experimental blocks were concatenated per participant. Participants detected near-threshold electrical finger stimulation and rated their confidence.",
+  "description": "A derivative BIDS EEG dataset of 1000 Hz BrainVision recordings from 83 healthy adults across two studies (43 in Study 1, 40 in Study 2). Participants performed a near-threshold somatosensory detection task with confidence ratings, with cued stimulus probability manipulated in a mini-block design (Study 1) and a trial-by-trial design (Study 2). The data support investigation of how pre-stimulus beta power relates to explicit and implicit perceptual biases.",
+  "methods_description": "EEG was recorded with BrainVision actiCAP systems (62 scalp channels plus ECG and VEOG, and respiration in Study 2). Study 1 was acquired at 2500 Hz and downsampled to 1000 Hz, and Study 2 was acquired at 1000 Hz. Blocks were concatenated with MNE-Python and converted to BrainVision BIDS, with behavioral data aligned to stimulus events.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -82,7 +82,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "510a36b1eaa646e5fa627166191581b97330637edb39824e46669e87ae244c37"
+  "source_hash": "d977f217eab4b5c7510dd452e478e5208c900c2550a3188db458856782ca68ab"
 }
