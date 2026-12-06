@@ -1,3 +1,6 @@
+1.0.2 2026-12-06
+  - sourcedata/README: corrected Study 1 attribution for 7TQ58Y_concatenated_raw.zip (sub-011, present in tree) and exact Edmond v3.0 behavioral CSV filenames.
+
 1.0.1 2026-12-06
   - events.json: added 'actiCAP USB Power On' and documented 'value'.
   - Study-2 *_eeg.json & *_channels.tsv: cleared invalid Nyquist cutoffs, populated HardwareFilters (0.015-1000 Hz), corrected Study-2 TaskDescription & EEGGround, and pinned SourceDatasets Version 3.0.

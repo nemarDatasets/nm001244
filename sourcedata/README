@@ -1,11 +1,10 @@
 # Upstream Source Inventory (Edmond doi:10.17617/3.ENMTDJ, v3.0)
 
 ## Files Converted
-- `raw_concatenated_expecon1_anon/*.fif`: 43 Study 1 continuous concatenated EEG recordings (acquired at 2500 Hz, downsampled upstream to 1000 Hz).
-- `raw_concatenated_expecon2_anon/*.fif` and `7TQ58Y_concatenated_raw.zip`: 40 Study 2 continuous concatenated EEG recordings (acquired at 1000 Hz).
-- `behavioral_data_expecon1.csv` and `behavioral_data_expecon2.csv`: trial-level behavioral metadata aligned onto `Stimulus/S  2` events (unused columns `subblock`, `gender`, and `ID` omitted).
-- `CACS-64_REF.bvef` and `ReadMe_EEG.txt` / `ReadMe_behavioraldata.txt`: channel montage and upstream documentation.
+- `raw_concatenated_expecon1_anon/*.fif` and `7TQ58Y_concatenated_raw.zip` (`sub-011` / `7TQ58Y`): 43 Study 1 (`ses-expecon1`) continuous concatenated EEG recordings (acquired at 2500 Hz, downsampled upstream to 1000 Hz).
+- `raw_concatenated_expecon2_anon/*.fif`: 40 Study 2 (`ses-expecon2`) continuous concatenated EEG recordings (acquired at 1000 Hz).
+- `behav_cleaned_for_eeg_expecon1_anonymized.csv` and `behav_cleaned_for_eeg_expecon2_anonymized.csv`: trial-level behavioral metadata aligned onto `Stimulus/S  2` events (unused columns `subblock`, `gender`, and `ID` omitted).
+- `CACS-64_REF.bvef`, `ReadMe_EEG.txt`, and `ReadMe_behavioraldata.txt`: channel montage and upstream documentation.
 
 ## Omitted Upstream Files
-- `sub-011` (`expecon1`) is absent from the deposited raw `.fif` archive.
-- Preprocessing/source-analysis derivatives, scripts, and behavioral-only summary tables remain at the Edmond v3.0 repository.
+- Preprocessing/source-analysis derivatives, analysis scripts, and behavioral-only summary tables remain at the Edmond v3.0 repository.
