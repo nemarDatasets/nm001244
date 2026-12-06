@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Converted ExPeCoN Study 1 and Study 2 concatenated FIF recordings from Edmond doi:10.17617/3.ENMTDJ (CC0-1.0) to BrainVision BIDS with CACS-64_REF montage, behavioral trial alignment, and verbatim Leipzig IRB approval.

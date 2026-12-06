@@ -1,0 +1,20 @@
+{
+  "TaskName": "somatosensory",
+  "Manufacturer": "Brain Products",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 1000,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 3043.879,
+  "RecordingType": "continuous",
+  "EEGReference": "FCz",
+  "EEGGround": "GND",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 62,
+  "EOGChannelCount": 1,
+  "ECGChannelCount": 1,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 1,
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "actiCAP 64ch BrainAmp",
+  "TaskDescription": "Near-threshold electrical somatosensory detection and confidence rating task (trial-by-trial cued probability design, 5 blocks). Upstream concatenated blocks (raw_concatenate) and downsampled to 1000 Hz from 1000 Hz acquisition."
+}

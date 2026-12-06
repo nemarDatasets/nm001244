@@ -1,0 +1,54 @@
+{
+  "trial_type": {
+    "Description": "Event marker from the BrainVision / concatenated MNE annotation stream.",
+    "Levels": {
+      "Stimulus/S  1": "Probability cue onset (Study 2: 1.7 s prior to stimulus onset).",
+      "Stimulus/S  2": "Near-threshold somatosensory stimulus/noise trial onset.",
+      "Stimulus/S  3": "Post-stimulus response prompt / trial marker.",
+      "NewSegment": "Concatenated experimental block boundary (upstream MNE raw_concatenate).",
+      "actiCAP Data On": "actiCAP recording start marker."
+    }
+  },
+  "trial": {
+    "Description": "Trial index from upstream behavioral CSV."
+  },
+  "block": {
+    "Description": "Experimental block index (2 to 6; block 1 was training)."
+  },
+  "signal_present": {
+    "Description": "Whether an electrical somatosensory stimulus was delivered.",
+    "Levels": {
+      "0": "Noise trial (no stimulus)",
+      "1": "Signal trial (near-threshold stimulus)"
+    }
+  },
+  "cue_probability": {
+    "Description": "Cued probability of a signal trial (0.25 or 0.75)."
+  },
+  "detection_response": {
+    "Description": "Participant yes/no detection response.",
+    "Levels": {
+      "0": "No",
+      "1": "Yes"
+    }
+  },
+  "confidence": {
+    "Description": "Participant confidence rating.",
+    "Levels": {
+      "0": "Unconfident",
+      "1": "Confident"
+    }
+  },
+  "rt_detection": {
+    "Description": "Detection response time.",
+    "Units": "s"
+  },
+  "rt_confidence": {
+    "Description": "Confidence rating response time.",
+    "Units": "s"
+  },
+  "stimulus_intensity_mv": {
+    "Description": "Electrical somatosensory stimulus intensity.",
+    "Units": "mV"
+  }
+}

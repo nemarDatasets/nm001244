@@ -1,0 +1,26 @@
+{
+  "participant_id": {
+    "Description": "Sequential BIDS participant code (sub-001..sub-083) assigned during curation."
+  },
+  "upstream_id": {
+    "Description": "Anonymized 6-character participant pseudonym used in the upstream Edmond deposit (FIF file names and behavioral CSV `ID` column)."
+  },
+  "study": {
+    "Description": "Experiment cohort in Forster et al. (2025).",
+    "Levels": {
+      "expecon1": "Study 1: mini-block probability environment (acquired at 2500 Hz, downsampled to 1000 Hz)",
+      "expecon2": "Study 2: trial-by-trial probability environment (acquired at 1000 Hz)"
+    }
+  },
+  "sex": {
+    "Description": "Self-identified gender from upstream behavioral CSV (1=female -> F, 0=male -> M).",
+    "Levels": {
+      "F": "Female",
+      "M": "Male"
+    }
+  },
+  "duration_hours": {
+    "Description": "Total continuous EEG recording duration across concatenated blocks.",
+    "Units": "h"
+  }
+}

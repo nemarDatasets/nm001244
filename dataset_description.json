@@ -1,0 +1,45 @@
+{
+  "Name": "Forster et al., 2025, Pre-stimulus beta power mediates explicit and implicit perceptual biases in distinct cortical areas",
+  "Version": "1.0.0",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Carina Forster",
+    "Martin Grund",
+    "Till Nierhaus",
+    "Jona Sassenhagen",
+    "Norman Forschack",
+    "Mina Jamshidi Idaji",
+    "Nikolai Axmacher",
+    "Arno Villringer",
+    "Bernhard Sehm",
+    "Vadim V. Nikulin",
+    "Michael Gaebler"
+  ],
+  "EthicsApprovals": [
+    "Both studies were approved by the Ethics Committee of the University of Leipzig\u2019s Medical Faculty (462/15-ek)."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s44271-025-00265-y",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12182587/"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.17617/3.ENMTDJ",
+      "URL": "https://edmond.mpg.de/dataset.xhtml?persistentId=doi:10.17617/3.ENMTDJ"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "ExPeCoN upstream preprocessing (MNE-Python)",
+      "Description": "Upstream authors concatenated experimental blocks with MNE raw_concatenate() and downsampled Study 1 (2500 Hz -> 1000 Hz) and Study 2 (1000 Hz) recordings and trigger streams to 1000 Hz FIF.",
+      "CodeURL": "https://github.com/CarinaFo/ExPeCoN_ms"
+    },
+    {
+      "Name": "nemar-digestion-framework (build_enmtdj.py)",
+      "Description": "Converted concatenated FIF recordings to BrainVision BIDS, attached CACS-64_REF.bvef montage, typed ECG/VEOG/Resp channels, scrubbed meas_date/acq_time, and aligned cleaned behavioral CSV columns to Stimulus/S  2 events."
+    }
+  ],
+  "HowToAcknowledge": "Please cite Forster et al. (2025), Communications Psychology (doi:10.1038/s44271-025-00265-y), and the Edmond repository doi:10.17617/3.ENMTDJ."
+}
