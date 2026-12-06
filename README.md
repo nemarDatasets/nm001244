@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001244-blue)](https://doi.org/10.82901/nemar.nm001244)
+
 # Forster et al., 2025, Pre-stimulus beta power mediates explicit and implicit perceptual biases in distinct cortical areas
 
 Source repository: https://edmond.mpg.de/dataset.xhtml?persistentId=doi:10.17617/3.ENMTDJ (DOI: 10.17617/3.ENMTDJ). Licence: CC0-1.0.
