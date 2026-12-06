@@ -1,0 +1,88 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Carina Forster": {
+      "orcid": "0000-0001-5827-4387"
+    },
+    "Martin Grund": {
+      "orcid": "0000-0002-1487-8506"
+    },
+    "Till Nierhaus": {},
+    "Jona Sassenhagen": {},
+    "Norman Forschack": {},
+    "Mina Jamshidi Idaji": {},
+    "Nikolai Axmacher": {},
+    "Arno Villringer": {
+      "orcid": "0000-0003-2604-2404"
+    },
+    "Bernhard Sehm": {},
+    "Vadim V. Nikulin": {},
+    "Michael Gaebler": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17617/3.ENMTDJ",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s44271-025-00265-y",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001244",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001244",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Forster et al., 2025, Pre-stimulus beta power mediates explicit and implicit perceptual biases in distinct cortical areas",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "59.24 GB (168 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "A derivative BIDS EEG dataset of 1000 Hz BrainVision recordings from 83 healthy adults across two studies (43 in Study 1, 40 in Study 2) performing a near-threshold somatosensory detection task with confidence ratings. The task manipulated cued stimulus probability to examine how pre-stimulus beta power relates to explicit and implicit perceptual biases. Recordings were concatenated across blocks, downsampled to 1000 Hz, and converted to BIDS with aligned behavioral data.",
+  "methods_description": "EEG was recorded with BrainVision actiCAP systems (62 scalp channels plus ECG, VEOG, and respiration belt in Study 2) at 2500 Hz in Study 1 and 1000 Hz in Study 2. Five experimental blocks were concatenated using MNE raw_concatenate() and downsampled to 1000 Hz. Participants performed near-threshold electrical finger stimulation detection and confidence rating under cued stimulus probability designs (mini-block in Study 1, trial-by-trial in Study 2).",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "beta oscillations"
+    },
+    {
+      "term": "somatosensory perception"
+    },
+    {
+      "term": "perceptual bias"
+    },
+    {
+      "term": "expectation"
+    },
+    {
+      "term": "confidence rating"
+    }
+  ],
+  "source_hash": "a9a74bdafd2139df7b132047bee885fee9ff8dceec0604eccf87d3b1927557c3"
+}
