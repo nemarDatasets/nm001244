@@ -1,6 +1,6 @@
 {
   "Name": "Forster et al., 2025, Pre-stimulus beta power mediates explicit and implicit perceptual biases in distinct cortical areas",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC0-1.0",
@@ -18,7 +18,7 @@
     "Michael Gaebler"
   ],
   "EthicsApprovals": [
-    "Both studies were approved by the Ethics Committee of the University of Leipzig\u2019s Medical Faculty (462/15-ek)."
+    "Both studies were approved by the Ethics Committee of the University of Leipzig’s Medical Faculty (462/15-ek)."
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.1038/s44271-025-00265-y",
@@ -27,13 +27,14 @@
   "SourceDatasets": [
     {
       "DOI": "10.17617/3.ENMTDJ",
-      "URL": "https://edmond.mpg.de/dataset.xhtml?persistentId=doi:10.17617/3.ENMTDJ"
+      "URL": "https://edmond.mpg.de/dataset.xhtml?persistentId=doi:10.17617/3.ENMTDJ",
+      "Version": "3.0"
     }
   ],
   "GeneratedBy": [
     {
       "Name": "ExPeCoN upstream preprocessing (MNE-Python)",
-      "Description": "Upstream authors concatenated experimental blocks with MNE raw_concatenate() and downsampled Study 1 (2500 Hz -> 1000 Hz) and Study 2 (1000 Hz) recordings and trigger streams to 1000 Hz FIF.",
+      "Description": "Upstream authors concatenated experimental blocks with MNE raw_concatenate(); Study 1 recordings (acquired at 2500 Hz) were downsampled to 1000 Hz, while Study 2 recordings were acquired at 1000 Hz.",
       "CodeURL": "https://github.com/CarinaFo/ExPeCoN_ms"
     },
     {

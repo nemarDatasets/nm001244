@@ -1,2 +1,7 @@
+1.0.1 2026-12-06
+  - events.json: added 'actiCAP USB Power On' and documented 'value'.
+  - Study-2 *_eeg.json & *_channels.tsv: cleared invalid Nyquist cutoffs, populated HardwareFilters (0.015-1000 Hz), corrected Study-2 TaskDescription & EEGGround, and pinned SourceDatasets Version 3.0.
+  - Added sourcedata/README and documented impedance/intensity units and edge cases (sub-020, sub-078) in README.md.
+
 1.0.0 2026-12-06
   - Converted ExPeCoN Study 1 and Study 2 concatenated FIF recordings from Edmond doi:10.17617/3.ENMTDJ (CC0-1.0) to BrainVision BIDS with CACS-64_REF montage, behavioral trial alignment, and verbatim Leipzig IRB approval.

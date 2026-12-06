@@ -7,7 +7,7 @@
   "RecordingDuration": 2830.919,
   "RecordingType": "continuous",
   "EEGReference": "FCz",
-  "EEGGround": "GND",
+  "EEGGround": "forehead (between Fp1 and Fp2)",
   "EEGPlacementScheme": "based on the extended 10/20 system",
   "EEGChannelCount": 62,
   "EOGChannelCount": 1,
@@ -16,5 +16,12 @@
   "MiscChannelCount": 1,
   "TriggerChannelCount": 0,
   "ManufacturersModelName": "actiCAP 64ch BrainAmp",
-  "TaskDescription": "Near-threshold electrical somatosensory detection and confidence rating task (trial-by-trial cued probability design, 5 blocks). Upstream concatenated blocks (raw_concatenate) and downsampled to 1000 Hz from 1000 Hz acquisition."
+  "TaskDescription": "Near-threshold electrical somatosensory detection and confidence rating task (trial-by-trial cued probability design, 5 blocks). Upstream concatenated blocks (raw_concatenate) acquired at 1000 Hz.",
+  "HardwareFilters": {
+    "BandpassFilter": {
+      "LowCutoff": 0.015,
+      "HighCutoff": 1000.0,
+      "Units": "Hz"
+    }
+  }
 }

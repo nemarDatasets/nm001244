@@ -6,8 +6,12 @@
       "Stimulus/S  2": "Near-threshold somatosensory stimulus/noise trial onset.",
       "Stimulus/S  3": "Post-stimulus response prompt / trial marker.",
       "NewSegment": "Concatenated experimental block boundary (upstream MNE raw_concatenate).",
-      "actiCAP Data On": "actiCAP recording start marker."
+      "actiCAP Data On": "actiCAP recording start marker.",
+      "actiCAP USB Power On": "actiCAP USB interface power-on marker recorded in BrainVision stream."
     }
+  },
+  "value": {
+    "Description": "MNE integer event identifier mapped from the BrainVision marker stream."
   },
   "trial": {
     "Description": "Trial index from upstream behavioral CSV."
