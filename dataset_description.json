@@ -42,5 +42,6 @@
       "Description": "Converted concatenated FIF recordings to BrainVision BIDS, attached CACS-64_REF.bvef montage, typed ECG/VEOG/Resp channels, scrubbed meas_date/acq_time, and aligned cleaned behavioral CSV columns to Stimulus/S  2 events."
     }
   ],
-  "HowToAcknowledge": "Please cite Forster et al. (2025), Communications Psychology (doi:10.1038/s44271-025-00265-y), and the Edmond repository doi:10.17617/3.ENMTDJ."
+  "HowToAcknowledge": "Please cite Forster et al. (2025), Communications Psychology (doi:10.1038/s44271-025-00265-y), and the Edmond repository doi:10.17617/3.ENMTDJ.",
+  "DatasetDOI": "10.82901/nemar.nm001244"
 }
